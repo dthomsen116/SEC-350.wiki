@@ -38,9 +38,13 @@ Create a standalone article on vyos. Make sure you document those commands used 
  
 > `set nat source rule 10 translation address masquerade`
 
-`set system name-server IP-ADDR` 
 
+`set system name-server IP-ADDR` 
 > sets the DNS address
+
+
+`set service dns forwarding`
+> Tell fw1 to forward DNS requests from the DMZ interface.
 
 ## Notes from the Process
 **Document any notes that were taken while working on the assignment.**
