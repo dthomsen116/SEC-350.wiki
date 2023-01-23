@@ -81,9 +81,9 @@ For Step 8, I had run into permission issues between the boxes. I kept recieving
 
 For Step 6, I had difficulties getting the webpage to show up on the rw01 box. I am unsure of the exact problem I encountered, but it was solved after some trial and error while going over the webserver config, the static route put in place on rw01, as well as the network settings for both boxes. I had reset all of the services being used and then switched to chrome as well. Some piece of this troubleshooting had led to the webpage to work properly in the end. 
 
+For Step 8, I was able to solve the issue of SSH not working. I had incorrectly set my gateway when making a static route for my rw01 box. After changing it to the proper address, it worked perfectly. 
+
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
 
 N/A
-
-Will work on finishing this and updating the T.J. as it is worked through
