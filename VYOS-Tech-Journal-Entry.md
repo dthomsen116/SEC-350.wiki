@@ -15,6 +15,9 @@ Create a standalone article on vyos. Make sure you document those commands used 
 `save`
 > saves the commit changes
 
+`exit discard`
+>exits VyOS and discards changes
+
 `system host-name HOSTNAME`
 > sets hostname
 
@@ -43,7 +46,15 @@ Create a standalone article on vyos. Make sure you document those commands used 
 > sets the DNS address
 
 
-`set service dns forwarding`
+`configure`
+
+`set service dns forwarding listen-address 172.16.50.2`
+
+`set service dns forwarding allow-from 172.16.50.0/29`
+
+`set service dns forwarding system`
+
+
 > Tell fw1 to forward DNS requests from the DMZ interface.
 
 ## Notes from the Process
