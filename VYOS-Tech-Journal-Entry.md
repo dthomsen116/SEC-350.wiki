@@ -46,7 +46,7 @@ Create a standalone article on vyos. Make sure you document those commands used 
 ## Notes from the Process
 **Document any notes that were taken while working on the assignment.**
 
-
+Will be listed in the lab's tech journal.
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
