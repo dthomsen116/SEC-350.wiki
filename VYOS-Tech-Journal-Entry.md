@@ -38,10 +38,9 @@ Create a standalone article on vyos. Make sure you document those commands used 
  
 > `set nat source rule 10 translation address masquerade`
 
-> `commit`
+`set system name-server IP-ADDR` 
 
-> `save`
- 
+> sets the DNS address
 
 ## Notes from the Process
 **Document any notes that were taken while working on the assignment.**
