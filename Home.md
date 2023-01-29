@@ -1,1 +1,10 @@
 Welcome to the SEC-350 wiki!
+
+# Directory
+| Date | Assignment | Link |
+| ------------- | ------------- | ------------- |
+| 1-22 | Lab 1.1 - Routing and DMZ | [1.1](https://github.com/dthomsen116/SEC-335/wiki/Assignment-1.1) |
+| 1-22 | VYOS Tech Journal Entry | [VyOS](https://github.com/dthomsen116/SEC-350/wiki/VYOS-Tech-Journal-Entry) |
+| 1-29 | Lab 2.1 - Standardizing on Timezone | [2.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-2.1-Standardizing-on-Time) |
+| 1-29 | Lab 2.2 Syslog Organization on log01 | [2.2](https://github.com/dthomsen116/SEC-350/wiki/Lab-2.2---Syslog-Organization-on-log01) |
+
