@@ -12,11 +12,28 @@ We will spend considerable time both implementing security controls and the mean
 **Document any notes that were taken while working on the assignment.**
 
 1. Setting up mgmt01
+> 
+> 
+> 
+> 
 
 
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
+
+- Augment your documentation to include how to change a vyos password
+
+![image](https://user-images.githubusercontent.com/71229951/215357633-81488839-d6ae-438d-afb2-dcb5ef10bd9e.png)
+
+
+- If you've not done so in your SYS classes, make sure to document how to use ssh keybased authentication.  Make this happen from mgmt01 to at least web01 or log01.
+
+-Address how to log authpriv messages on linux systems
+
+-Augment your rsyslog documentation to cover the new drop in file configuration on the server as well as the changes to the web01 client to forward authentication events.
+
+-Describe how to forward authentication events from vyos to a remote syslog server
 
 
 
