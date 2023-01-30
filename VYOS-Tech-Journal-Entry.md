@@ -24,6 +24,13 @@ Create a standalone article on vyos. Make sure you document those commands used 
 `set system login user [username] authentication plaintext-password [password]`
 > changes password
 
+`set protocols static route 0.0.0.0/0 next-hop [addr]`
+> Sets the gateway address
+
+`set system name-server 172.16.150.2`
+> Sets the name-server
+
+
 `show/set interfaces`
 > show will show the current config for the interfaces as well as if they are up or down.
 
