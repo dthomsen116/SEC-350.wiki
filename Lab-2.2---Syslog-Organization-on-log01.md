@@ -59,6 +59,17 @@ We will spend considerable time both implementing security controls and the mean
 ![image](https://user-images.githubusercontent.com/71229951/215357633-81488839-d6ae-438d-afb2-dcb5ef10bd9e.png)
 
 
+- Include the process to making an RSA KEY pair
+
+> - `ssh-keygen -t rsa` -> makes the key pair
+
+> - `ssh-copy-id user@ip`
+
+> - Make sure permissions are correct and if there are issues restart the box
+
+
+
+
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
