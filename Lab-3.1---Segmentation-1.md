@@ -20,55 +20,81 @@ In this lab, we are going to segment our network by adding a new firewall and a 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
 
-1. Setting up mgmt01
+1. Set up wks01-david
 
-> mgmt01 should be placed on your LAN w/ appropriate ip
+> - Named account
 
-> named admin user/new password
+> - IP settings
 
-> Install Chrome Remote Desktop
+> - Proper Wiring
 
-> Make NAT source rules for the LAN as well as additional DNS forwarding enteries
+> - Hostname
 
-![image](https://user-images.githubusercontent.com/71229951/215357874-b14720fa-b087-4543-9d32-ef6a0fc16ddf.png)
+> Test (whoami, hostname, ping, etc.)
 
-2. Log organization 
+2. Make sure the HTTP page is accessible from the wks01
 
-> edit the rsyslog.conf and comment out the UDP and TCP rules so a custom rules file can be added. 
+3. Set up fw-mgmt-david
 
-> (in the /etc/rsyslog.d/ dir) `wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf` 
+> - Named account
 
-> restart rsyslog
+> - IP settings
 
-3. Web01 Log Auth Events
+> - Proper Wiring
 
-> modify the sec350-client.conf file to include the line `authpriv.* @172.16.50.5`
+> - Hostname
 
-> Fail an ssh attempt into web01 then check the logs on log01 in order to see if the new rules had been applied. 
+4. Set up DNS and interfaces on the fw-mgmt-box
 
-4. fw01 Log Auth Events
+- DNS
 
-> `set system syslog host 172.16.50.5 facility authpriv level info` -> commit and save
+> `set service dns forwarding listen-address 172.16.150.2`
 
-> exit vyos and spoof invalid logins
+> `set service dns forwarding allow-from 172.16.200.0/28`
 
-> Check logs to see the failed login attempts
+> `set service dns forwarding system`
+
+-Interfaces
+
+> 'set interfaces ethernet ethx address [address]`
+
+> 'set interfaces ethernet ethx description [desc]`
+
+5. Set up mgmt02-david
+
+> - Named account
+
+> - IP settings
+
+> - Proper Wiring
+
+> - Hostname
+
+6. Set up a new NAT rule (30) 
+
+![image](https://user-images.githubusercontent.com/71229951/215546898-0abb533f-da3a-4c88-a4a3-ed48e569e60a.png)
+
+> Commands found in [VyOS](https://github.com/dthomsen116/SEC-350/wiki/VYOS-Tech-Journal-Entry)
+
+7. Kill Log01 and set up wazuh-david
+
+> - Named account
+
+> - IP settings
+
+> > Used `/etc/netplan` conf file
+
+> - Proper Wiring
+
+> - Hostname
+
+> > Used `/etc/hostname`
+
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
-- Augment your documentation to include how to change a vyos password
 
-![image](https://user-images.githubusercontent.com/71229951/215357633-81488839-d6ae-438d-afb2-dcb5ef10bd9e.png)
-
-
-- Include the process to making an RSA KEY pair
-
-> - `ssh-keygen -t rsa` -> makes the key pair
-
-> - `ssh-copy-id user@ip`
-
-> - Make sure permissions are correct and if there are issues restart the box
 
 
 
@@ -76,12 +102,14 @@ In this lab, we are going to segment our network by adding a new firewall and a 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
-N/A
+- Ran into issues accessing the HTTP page from WKS01
+
+
 
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
-N/A
+- To troubleshoot and fix the web server I first checked all of the wiring and networking on all of the boxes that were supposed to access it. None were able to access it as we went up the line and eventually after curling the ip, it was shown that no ports were open. I had forgot to make the ports stay open using the `--permanent` tag for `firewall-cmd`
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
