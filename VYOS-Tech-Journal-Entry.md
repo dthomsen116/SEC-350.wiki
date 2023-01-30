@@ -21,6 +21,8 @@ Create a standalone article on vyos. Make sure you document those commands used 
 `system host-name HOSTNAME`
 > sets hostname
 
+``
+
 `show/set interfaces`
 > show will show the current config for the interfaces as well as if they are up or down.
 
