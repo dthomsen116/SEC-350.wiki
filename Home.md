@@ -8,4 +8,5 @@ Welcome to the SEC-350 wiki!
 | 1-29 | Lab 2.1 - Standardizing on Timezone | [2.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-2.1-Standardizing-on-Time) |
 | 1-29 | Lab 2.2 Syslog Organization on log01 | [2.2](https://github.com/dthomsen116/SEC-350/wiki/Lab-2.2---Syslog-Organization-on-log01) |
 | 1-30 | Lab 3.1 Segmentation 1 | [3.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-3.1---Segmentation-1) |
+| 2-3 | Lab 3.2 - Wazuh | [3.2](https://github.com/dthomsen116/SEC-350/wiki/Lab-3.2---Wazuh) |
 
