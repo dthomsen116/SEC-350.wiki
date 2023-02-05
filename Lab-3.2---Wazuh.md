@@ -8,9 +8,11 @@ You've seen what a centralized syslog server can do in terms of receipt and orga
 ## Useful Commands 
 **List out any commands that were used or found to be helpful during the process.**
 
-`curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a`
+- `curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a`
 
 > installs Wazuh
+
+- [Wazuh Quickstart](https://documentation.wazuh.com/current/quickstart.html)
 
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
