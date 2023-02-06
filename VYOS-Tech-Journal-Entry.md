@@ -67,6 +67,9 @@ Create a standalone article on vyos. Make sure you document those commands used 
 
 > Tell fw1 to forward DNS requests from the DMZ interface.
 
+
+> [Vyos FW CMDs](https://docs.vyos.io/en/equuleus/configuration/firewall/index.html)
+
 ## Notes from the Process
 **Document any notes that were taken while working on the assignment.**
 
