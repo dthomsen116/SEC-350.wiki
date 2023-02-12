@@ -6,21 +6,22 @@
 
 Threat Analysis report done by the Cybereason team regarding the IcedID infection, aka BokBot, which was a banking trojan used to steal personal financial information and has been around since at least 2017~.
 
-### Key Observations
+### Responses
 
-- Fast Moving
+**Pick 1 Tactic, Technique or Procedure that is of interest to you and describe in your own words how the attacker's TTP could be identified by a defender.** 
 
-> - initial infection to lateral movement took less than an hour and the AD domain was compromised in under a day 
+One TTP that is of interest to me is Lateral Movement as this is the act of elevating permissions or moving around the network in search of higher priority data. 
 
-- Standardized Attack Flow
+**The Attacker's process**
 
-> - The attack seemed to follow a routine of commands, theft, and lateral movement, then executing Cobalt Strike on the compromised host. 
+- pinged the host to see if it was online
 
-- Techniques Borrowed From Other Groups
+- used wmic.exe to create a remote file
 
-> - TTPs resembled other attacks from other groups
+- once on the remote host, they executed the same command but using another file name. 
 
-- Change of Initial Infection Vector
+> "The attacker continued to follow this process throughout the network, using ping.exe to see if the host is online, moving laterally through WMI, and executing Cobalt Strike payload for a better foothold."
 
-> - 
-- Quick Exfiltration 
+**How could this be identified by a defender?**
+
+- The pings would likely have been logged in the system somewhere to catch the initial exploitation, and the path could be followed based on the commands input and files created as the attacker had moved laterally throughput the network. 
