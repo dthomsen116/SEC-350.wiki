@@ -16,9 +16,9 @@ Welcome to the SEC-350 wiki!
 # Labs and Submission Documents
 | Assignment | Lab Doc | Submission Doc
 | ------------- | ------------- | ------------- |
-| Lab 1.1 - Routing and DMZ | [1.1](https://github.com/dthomsen116/SEC-335/wiki/Assignment-1.1) |
-| Lab 2.1 - Standardizing on Timezone | [2.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-2.1-Standardizing-on-Time) |
-| Lab 2.2 Syslog Organization on log01 | [2.2](https://github.com/dthomsen116/SEC-350/wiki/Lab-2.2---Syslog-Organization-on-log01) |
-| Lab 3.1 Segmentation 1 | [3.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-3.1---Segmentation-1) |
-| Lab 3.2 - Wazuh | [3.2](https://github.com/dthomsen116/SEC-350/wiki/Lab-3.2---Wazuh) |
-| Lab 4.1 - Network Firewalls| [4.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-4.1---Network-Firewalls) |
+| Lab 1.1 - Routing and DMZ | [LabDoc1.1](https://github.com/dthomsen116/SEC-350/blob/main/Lab_Docs/Lab%201.1%20-%20Routing%20and%20DMZ.pdf) | [SubDoc1.1](https://github.com/dthomsen116/SEC-335/wiki/Assignment-1.1)
+| Lab 2.1 - Standardizing on Timezone | [LabDoc2.1](https://github.com/dthomsen116/SEC-350/blob/main/Lab_Docs/Lab%202.1%20Standardizing%20on%20Time.pdf) | [SubDoc2.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-2.1-Standardizing-on-Time)
+| Lab 2.2 Syslog Organization on log01 | [LabDoc2.2](https://github.com/dthomsen116/SEC-350/blob/main/Lab_Docs/Lab%202.2%20-%20Syslog%20Organization%20on%20log01.pdf) |  [SubDoc2.2](https://github.com/dthomsen116/SEC-350/wiki/Lab-2.2---Syslog-Organization-on-log01) 
+| Lab 3.1 Segmentation 1 | [LabDoc3.1](https://github.com/dthomsen116/SEC-350/blob/main/Lab_Docs/Lab%203.1%20Segmentation%201%20.pdf) | [SubDoc3.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-3.1---Segmentation-1)
+| Lab 3.2 - Wazuh | [LabDoc3.2](https://github.com/dthomsen116/SEC-350/blob/main/Lab_Docs/Lab%203.2%20-%20Wazuh%20-%20S23.pdf) | [SubDoc3.2](https://github.com/dthomsen116/SEC-350/wiki/Lab-3.2---Wazuh)
+| Lab 4.1 - Network Firewalls| [LabDoc4.1](https://github.com/dthomsen116/SEC-350/blob/main/Lab_Docs/Lab%204.1%20-%20Network%20Firewalls%201.pdf) | [SubDoc4.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-4.1---Network-Firewalls)
