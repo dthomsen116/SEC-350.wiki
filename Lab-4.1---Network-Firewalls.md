@@ -17,7 +17,11 @@ In this lab we are going to shut down and then manage traffic between the LAN, D
 ## Steps from the Process
 **Document any notes that were taken while working on the assignment.**
 
+Please refer to the lab documentation, as well as the submission documentation, linked below. 
 
+- [LabDoc4.1](https://github.com/dthomsen116/SEC-350/blob/main/Lab_Docs/Lab%204.1%20-%20Network%20Firewalls%201.pdf)
+
+- [SubDoc4.1](https://github.com/dthomsen116/SEC-350/blob/main/Submission_Docs/Thomsen_4.1%20-%20Network%20Firewalls.pdf)
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
