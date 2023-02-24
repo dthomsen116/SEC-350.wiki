@@ -1,1 +1,46 @@
-s
+# Thomsen Tech Journal
+
+## Stated Goal of the Assignment
+
+Your security engineering technical lead --has asked you to investigate a potential security tool called [OSQuery](https://www.osquery.io/).  They have asked that you be prepared to demonstrate the application itself and its integration into the corporate EDR platform (wazuh).  You are expected to demo your results to the full security engineering team in two weeks.
+
+
+## Useful Sources
+**List out any sources that were used or found to be helpful during the process.**
+
+- [osquery](https://unixcop.com/osquery-integration-with-wazuh/)
+
+- [wazuh.docs](https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html)
+
+- [OSQuery](https://www.osquery.io/)
+
+- [install guide](https://osquery.readthedocs.io/en/stable/installation/install-linux/)
+
+- []()
+
+## Steps from the Process that differ from the guides followed
+**Document any notes that were taken while working on the assignment.**
+
+
+
+
+## Additional Notes
+**Include any additional notes or observations made while working on the assignment.**
+
+N/A
+
+## Troubles Encountered
+**List out any issues that were encountered while working on the assignment. **
+
+ 1) ![image](https://user-images.githubusercontent.com/71229951/221073236-ca95422f-38b3-4094-bf96-d36bd4b8b319.png)
+
+
+## Resolutions
+**If any issues were solved, list out the resolutions for each problem.**
+
+N/A
+
+## Further Questions
+**List out any questions that arose while working on the assignment.**
+
+N/A
