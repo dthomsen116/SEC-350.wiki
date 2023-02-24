@@ -11,6 +11,7 @@ Welcome to the SEC-350 wiki!
 | 2-3 | Lab 3.2 - Wazuh | [3.2](https://github.com/dthomsen116/SEC-350/wiki/Lab-3.2---Wazuh) |
 | 2-6 | Lab 4.1 - Network Firewalls| [4.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-4.1---Network-Firewalls) |
 | 2-12 | Week 4 - TTPs| [4.ttp](https://github.com/dthomsen116/SEC-350/wiki/Week-4---TTPs) |
+| 2-23 | Project 1 - OSQuery | [1P](https://github.com/dthomsen116/SEC-350/wiki/Project1-OSQuery) |
 
 
 # Labs and Submission Documents
