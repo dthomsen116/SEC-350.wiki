@@ -15,9 +15,9 @@
 
 Please refer to the lab documentation, as well as the submission documentation, linked below. 
 
-- [LabDoc6.1]()
+- [LabDoc6.1](https://github.com/dthomsen116/SEC-350/blob/main/Lab_Docs/Lab%206.1%20Port%20Forwarding%20and%20Jump%20Boxes.pdf)
 
-- [SubDoc6.1]()
+- [SubDoc6.1](https://github.com/dthomsen116/SEC-350/blob/main/Submission_Docs/Thomsen_6.1%20Port%20Forwarding%20and%20Jump%20Boxes.pdf)
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
