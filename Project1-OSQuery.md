@@ -24,9 +24,9 @@ Your security engineering technical lead --has asked you to investigate a potent
 ## Steps from the Process that differ from the guides followed
 **Document any notes that were taken while working on the assignment.**
 
--[LabDocs 1P]()
+- [LabDocs 1P]()
 
--[SubDocs 1P]()
+- [SubDocs 1P]()
 
 
 ## Additional Notes
