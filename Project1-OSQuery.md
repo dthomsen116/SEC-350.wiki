@@ -1,6 +1,6 @@
 # Thomsen Tech Journal
 
-## Partner: [Abijah B.]()
+## Partner: [Abijah B.](https://github.com/T20A026/SEC-350-01-Enterprise-Network-Security/wiki/Project-1,-osquery)
 
 ## Stated Goal of the Assignment
 
