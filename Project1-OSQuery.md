@@ -16,12 +16,17 @@ Your security engineering technical lead --has asked you to investigate a potent
 
 - [install guide](https://osquery.readthedocs.io/en/stable/installation/install-linux/)
 
-- []()
+- [Classmate Paul](https://paul-gleason.gitbook.io/sec-350-enterprise-and-network-security-controls-1/projects/osquery )
+
+- [OSquery examples](https://www.rapid7.com/blog/post/2016/05/09/introduction-to-osquery-for-threat-detection-dfir/ )
+
 
 ## Steps from the Process that differ from the guides followed
 **Document any notes that were taken while working on the assignment.**
 
+-[LabDocs 1P]()
 
+-[SubDocs 1P]()
 
 
 ## Additional Notes
@@ -38,7 +43,7 @@ N/A
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
-N/A
+- pid issue is caused when enabling the service as followed in the actual wazuh docs. It was altered in my SubDoc. 
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
