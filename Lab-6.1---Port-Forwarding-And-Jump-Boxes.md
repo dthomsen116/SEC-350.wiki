@@ -24,7 +24,7 @@ Please refer to the lab documentation, as well as the submission documentation, 
 
 Configs:
 
-###FWO1
+### FWO1
 ```
 set nat destination rule 10 description HTTP->WEB01
 set nat destination rule 10 destination port 80
