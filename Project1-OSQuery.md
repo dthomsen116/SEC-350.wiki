@@ -1,5 +1,7 @@
 # Thomsen Tech Journal
 
+## Partner: [Abijah B.]()
+
 ## Stated Goal of the Assignment
 
 Your security engineering technical lead --has asked you to investigate a potential security tool called [OSQuery](https://www.osquery.io/).  They have asked that you be prepared to demonstrate the application itself and its integration into the corporate EDR platform (wazuh).  You are expected to demo your results to the full security engineering team in two weeks.
@@ -43,7 +45,7 @@ N/A
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
-- pid issue is caused when enabling the service as followed in the actual wazuh docs. It was altered in my SubDoc. 
+- pid issue is caused when enabling the service as followed in the actual wazuh docs. It was altered in our SubDoc. 
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
