@@ -53,12 +53,12 @@ set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
-N/A
+- Passwordless ssh
 
 ## Resolutions
 **If any issues were solved, list out the resolutions for each problem.**
 
-N/A
+![image](https://user-images.githubusercontent.com/71229951/221431016-acf83c7f-89f8-4ec5-9cb1-7b5e38f71680.png)
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
