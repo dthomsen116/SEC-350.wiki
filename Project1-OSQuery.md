@@ -26,9 +26,11 @@ Your security engineering technical lead --has asked you to investigate a potent
 ## Steps from the Process that differ from the guides followed
 **Document any notes that were taken while working on the assignment.**
 
-- [LabDocs 1P]()
+- [LabDocs 1P](https://github.com/dthomsen116/SEC-350/blob/main/Lab_Docs/Project%201%20-%20OSQuery.pdf)
 
-- [SubDocs 1P]()
+- [SubDocs + Video Link 1P](https://github.com/dthomsen116/SEC-350/blob/main/Submission_Docs/Thomsen_Project%201%20OSQuery.pdf)
+
+- [Partner Git](https://github.com/T20A026/SEC-350-01-Enterprise-Network-Security/wiki/Project-1,-osquery)
 
 
 ## Additional Notes
