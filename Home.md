@@ -13,6 +13,7 @@ Welcome to the SEC-350 wiki!
 | 2-12 | Week 4 - TTPs| [4.ttp](https://github.com/dthomsen116/SEC-350/wiki/Week-4---TTPs) |
 | 2-23 | Project 1 - OSQuery | [1P](https://github.com/dthomsen116/SEC-350/wiki/Project1-OSQuery) |
 | 2-26 | Lab 6.1 - Port Forwarding and Jump Boxes | [6.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-6.1---Port-Forwarding-And-Jump-Boxes) |
+| 2-27 | Assessment Prep | [ASS](https://github.com/dthomsen116/SEC-350/wiki/Assessment-Prep) |
 
 
 # Labs and Submission Documents
