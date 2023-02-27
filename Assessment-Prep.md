@@ -1,4 +1,4 @@
-# Assessment Description: For the assessment, you will be given a 3 zone network to configure that consists of:
+# **Assessment Description: For the assessment, you will be given a 3 zone network to configure that consists of:**
 
 ## Network Diagram:
 
@@ -13,7 +13,11 @@
 
 ### dhcp01:  A LAN based dhcp server running Ubuntu
 
-# Requirements
+
+***
+
+
+# **Requirements**
 
 ## All systems should have an accurate hostname.
 
@@ -65,8 +69,9 @@
 
 ## WKS1 should use dhcp addressing
 
+***
 
-# Hints
+# **Hints**
 
 ## You do not need to work serially through this assessment, it is the end result that matters. If you are waiting for a reboot on traveler, then start configuring your other servers.
 
