@@ -21,9 +21,27 @@
 
 ## All systems should have an accurate hostname.
 
+Windows: 
 
+![image](https://user-images.githubusercontent.com/71229951/221952709-6fa19a16-fe01-43c1-9ac2-b0a56f7292c7.png)
+
+![image](https://user-images.githubusercontent.com/71229951/221952735-716d8c54-3d70-473d-8d96-6a56e999bf07.png)
+
+Linux: 
+
+- edit /etc/hostname
+
+Vyos:
+
+- `set system login user [user] authentication plaintext-password [password]`
 
 ## All Linux systems should have a named sudo or administrator user.
+
+- `useradd [user]` 
+
+- `passwd [user]`
+
+- `usermod -aG sudo/wheel [user]`
 
 
 
