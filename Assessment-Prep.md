@@ -18,7 +18,7 @@
 
 # Configs 
 
-# Traveler
+## Traveler
 
 ### CONFIG
 
@@ -57,12 +57,6 @@ ssh-keygen.exe -f .\ssh-keys
 
 ### SFTP
 ```
-#!/bin/bash
-WINDOWSUSER="paul"
-WINDOWSIP="10.0.17.27"
-JUMPUSER="paul-jump"
-JUMPIP="172.16.50.4"
-
 sftp david@$10.0.17.27:ssh-keys.pub
 scp ssh-keys.pub david@$172.16.50.4:travel.pub
 
@@ -73,7 +67,7 @@ END
 ```
 
 
-# Edge01-David
+## Edge01-David
 
 _VMWare Config: adap1: WAN adap2: DMZ adap3: LAN_
 
@@ -298,6 +292,8 @@ from DMZ firewall name DMZ-2-LAN
 from WAN firewall name WAN-2-LAN
 interface eth2
 ```
+
+## NGINX
 
 
 
