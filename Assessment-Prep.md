@@ -16,6 +16,235 @@
 
 ***
 
+# Configs 
+
+## Traveler
+
+- Change VMWare adapter (WAN)
+- Champuser Login
+- 
+
+## Edge01-David
+
+_VMWare Config: adap1: WAN adap2: DMZ adap3: LAN_
+
+
+```
+- set service ssh listen-address '0.0.0.0'
+- set interfaces ethernet eth0 address '10.0.17.115/24'
+```
+
+## FIREWALL
+
+### NAME: DMZ-2-LAN
+```
+default-action drop
+enable-default-log
+
+rule 1:
+action accept
+state establised enable
+
+rule 10: 
+action accept
+desc: "wazuh comms w wazuhServ"
+destination address 172.16.200.10
+destination port 1514-1515
+protocol tcp
+```
+
+### NAME: DMZ-2-WAN
+```
+default-action drop
+enable-default-log
+
+rule 1:
+action accept
+state establised enable
+
+rule 999: 
+action accept
+source address 172.16.50.3
+```
+
+### NAME: LAN-2-DMZ
+```
+default-action drop
+enable-default-log
+
+rule 1:
+action accept
+state establised enable
+
+rule 10: 
+action accept
+desc: "HTTP from LAN 2 NGINX"
+destination address 172.16.50.3
+destination port 80
+protocol tcp
+
+rule 20: 
+action accept
+desc: "ssh from mgmt01 2 DMZ"
+destination address 172.16.50.0/29
+destination port 22
+protocol tcp
+source address 172.16.150.10
+```
+
+### NAME: LAN-2-WAN
+```
+default-action drop
+enable-default-log
+
+rule 1:
+action accept
+state establised enable
+
+```
+
+### NAME: WAN-2-DMZ
+```
+default-action drop
+enable-default-log
+
+rule 1:
+action accept
+state establised enable
+
+rule 10: 
+action accept
+desc: "HTTP from WAN 2 DMZ"
+destination address 172.16.50.3
+destination port 80
+protocol tcp
+
+rule 20: 
+action accept
+desc: "SSH from WAN 2 DMZ"
+destination address 172.16.50.4
+destination port 22
+protocol tcp
+```
+
+### NAME: WAN-2-LAN
+```
+default-action drop
+enable-default-log
+
+rule 1:
+action accept
+state establised enable
+
+```
+
+## Interfaces 
+
+### ethernet eth0
+```
+address 10.0.17.115/24
+desc: WAN
+```
+
+### ethernet eth1
+```
+address 172.16.50.2/29
+desc: DMZ
+```
+
+### ethernet eth2
+```
+address 172.16.150.2/24
+desc: LAN
+```
+
+## NAT
+
+### DESTINATION
+
+```
+rule 10:
+desc: HTTP-2-NGINX
+destination port 80 
+inbound interface eth0
+protocol tcp 
+translation address 172.16.50.3
+translation port 80
+
+rule 20:
+desc: WAN-2-JUMP
+destination port 22 
+inbound interface eth0
+protocol tcp 
+translation address 172.16.50.4
+translation port 22
+```
+
+### SOURCE
+
+```
+rule 10:
+desc: NAT from DMZ-2-WAN
+outbound interface eth0
+source address 172.16.50.3
+translation address masquerade
+
+rule 20:
+desc: NAT from LAN-2-WAN
+outbound interface eth0
+source address 172.16.150.0/24
+translation address masquerade
+
+rule 30:
+desc: NAT from MGMT-2-WAN
+outbound interface eth0
+source address 172.16.200.0/28
+translation address masquerade
+```
+
+### Protocols
+```
+rip:
+interface eth2
+network 172.16.50.0/29
+
+static:
+route 0.0.0.0/0
+next hop 10.0.17.2
+```
+
+### SERVICE
+```
+dns:
+forwarding allow-from 172.16.50.0/29
+forwarding allow-from 172.16.150.0/24
+forwarding listen-address 172.16.50.2
+forwarding listen-address 172.16.150.2
+forwarding system
+
+ssh: 
+listen address 172.16.150.2
+```
+
+### ZONE POLICY
+```
+zone WAN:
+from DMZ firewall name DMZ-2-WAN
+from LAN firewall name LAN-2-WAN
+interface eth0
+
+zone DMZ:
+from LAN firewall name LAN-2-DMZ
+from WAN firewall name WAN-2-DMZ
+interface eth1
+
+zone LAN
+from DMZ firewall name DMZ-2-LAN
+from WAN firewall name WAN-2-LAN
+interface eth2
+```
+
+
 
 # **Requirements**
 
