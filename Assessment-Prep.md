@@ -300,8 +300,8 @@ interface eth2
 - _SUBNET: 255.255.255.0_
 - _DNS: 172.16.50.2_
 
-![](https://systemzone.net/wp-content/uploads/2021/07/Ubuntu-Set-Static-IP-with-Netplan.png)
-> Example of a Netplan setup if necessary. (No rederer or search fields necessary)
+![image](https://user-images.githubusercontent.com/71229951/223015557-233523a8-dece-43ff-94e9-513098fdcc5e.png)
+> Example of a Netplan setup if necessary.
 
 ### USERNAME/HOSTNAME etc.
 ```
