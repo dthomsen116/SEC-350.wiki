@@ -363,14 +363,6 @@ All Linux systems should have a named sudo or administrator user.
 
 - `usermod -aG sudo/wheel [user]`
 
-## nginx01 and dhcp01 should have wazuh agents installed
-
-## nginx01 should have a custom web page (practice this on jump)
-
-- create /usr/share/nginx/html/index.html
-
-
-
 
 ***
 
