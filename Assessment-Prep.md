@@ -57,10 +57,10 @@ ssh-keygen.exe -f .\ssh-keys
 
 ### SFTP
 ```
-sftp david@$10.0.17.27:ssh-keys.pub
-scp ssh-keys.pub david@$172.16.50.4:travel.pub
+sftp david@10.0.17.27:ssh-keys.pub
+scp ssh-keys.pub david@172.16.50.4:travel.pub
 
-ssh david@$172.16.50.4 
+ssh david@172.16.50.4 
 sudo -i
 cat /home/david/travel.pub >> /home/jump-david/.ssh/authorized_keys
 END
