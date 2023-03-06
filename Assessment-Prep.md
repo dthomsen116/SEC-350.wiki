@@ -295,27 +295,67 @@ interface eth2
 
 ## NGINX
 
+- _IP: 172.16.50.3_
+- _GATEWAY: 172.16.50.2_
+- _SUBNET: 255.255.255.0_
+- _DNS: 172.16.50.2_
 
+![](https://systemzone.net/wp-content/uploads/2021/07/Ubuntu-Set-Static-IP-with-Netplan.png)
+> Example of a Netplan setup if necessary. (No rederer or search fields necessary)
+
+### USERNAME/HOSTNAME etc.
+```
+sudo adduser david
+sudo usermod -aG sudo david
+sudo hostnamectl set-hostname nginx-david
+
+sudo reboot
+sudo deluser champuser
+```
+
+### NGINX
+```
+sudo apt install nginx -y
+
+cd /var/www/html
+vim index.html
+
+davids custom page
+:wq
+
+
+sudo systemctl enable nginx
+sudo systemctl start nginx
+sudo systemctl status nginx
+```
+
+
+## DHCP 
+```
+sudo apt install isc-dhcp-server -y
+
+#backup
+cp /etc/dhcp/dhcpd.conf /etc/dhcp/dhcpd.conf.backup
+
+vim /etc/dhcp/dhcpd.conf
+
+subnet 172.16.150.0 netmask 255.255.255.0 {
+    option routers 172.16.150.2;
+    option subnet-mask 255.255.255.0;
+    option domain-name-servers 172.16.150.2;
+    range 172.16.150.100 172.16.150.150;
+    default-lease-time 3600;
+    max-lease-time 14400;
+    }
+
+
+systemctl enable dhcpd
+systemctl start dhcpd
+```
 
 # **Requirements**
 
-## All systems should have an accurate hostname.
-
-Windows: 
-
-![image](https://user-images.githubusercontent.com/71229951/221952709-6fa19a16-fe01-43c1-9ac2-b0a56f7292c7.png)
-
-![image](https://user-images.githubusercontent.com/71229951/221952735-716d8c54-3d70-473d-8d96-6a56e999bf07.png)
-
-Linux: 
-
-- edit /etc/hostname
-
-Vyos:
-
-- `set system login user [user] authentication plaintext-password [password]`
-
-## All Linux systems should have a named sudo or administrator user.
+All Linux systems should have a named sudo or administrator user.
 
 - `useradd [user]` 
 
@@ -323,49 +363,14 @@ Vyos:
 
 - `usermod -aG sudo/wheel [user]`
 
-
-
-## The two new ubuntu systems do not have a firewall enabled, this is ok (for now)
-
-
-
-## wks1, mgmt01 should be able to surf the internet.
-
-
-
-## wks1, mgmt1 should be able to navigate to nginx01
-
-
-
-## mgmt01 should be able to ssh to nginx01
-
-
-
-## nginx01 should be able to ping log01
-
-
-
 ## nginx01 and dhcp01 should have wazuh agents installed
-
-
 
 ## nginx01 should have a custom web page (practice this on jump)
 
-
-
-## traveler should be able to get to nginx01's custom test page by navigating to edge01's WAN IP address.
-
-
-
-## traveler should be able to perform ssh key- based authentication with jump.  Traveler is a Windows box, but ssh on powershell is nearly exactly the same as linux to include key generation.  You will need to add a new public key to authorized_keys.
+- create /usr/share/nginx/html/index.html
 
 
 
-## dhcp01 should serve a pool of dhcp addresses to the LAN from .100 to .150.
-
-
-
-## WKS1 should use dhcp addressing
 
 ***
 
