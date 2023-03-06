@@ -18,20 +18,75 @@
 
 # Configs 
 
-## Traveler
+# Traveler
 
-- Change VMWare adapter (WAN)
-- Champuser Login
-- 
+### CONFIG
 
-## Edge01-David
+- _IP: 10.0.17.27_
+- _GATEWAY: 10.0.17.2_
+- _SUBNET: 255.255.255.0_
+- _DNS: 10.0.17.2_
+
+```
+$Password = Read-Host -AsSecureString
+New-LocalUser "david" -Password $Password -FullName "david" 
+Add-LocalGroupMember -Group "Administrators" -Member "david"
+
+Rename-Computer -NewName "traveler-david" -Restart
+```
+
+## Keygen/sending to JUMP
+
+### ADMIN INSTALL OPENSSH
+```
+# Install OpenSSH , does not install if "ssh" folder exists
+if (!(Test-Path "C:\ProgramData\ssh\ssh_host_rsa_key")) {
+    Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+}
+
+
+Start-Service sshd
+Set-Service -Name sshd -StartupType Automatic
+```
+
+### USER RUN
+```
+# Generate Keys
+ssh-keygen.exe -f .\ssh-keys 
+```
+
+### SFTP
+```
+#!/bin/bash
+WINDOWSUSER="paul"
+WINDOWSIP="10.0.17.27"
+JUMPUSER="paul-jump"
+JUMPIP="172.16.50.4"
+
+sftp david@$10.0.17.27:ssh-keys.pub
+scp ssh-keys.pub david@$172.16.50.4:travel.pub
+
+ssh david@$172.16.50.4 
+sudo -i
+cat /home/david/travel.pub >> /home/jump-david/.ssh/authorized_keys
+END
+```
+
+
+# Edge01-David
 
 _VMWare Config: adap1: WAN adap2: DMZ adap3: LAN_
 
 
 ```
-- set service ssh listen-address '0.0.0.0'
-- set interfaces ethernet eth0 address '10.0.17.115/24'
+set system host-name 'edge01-david'
+set system name-server '10.0.17.2'
+
+set system login user vyos authentication plaintext-password [PASS HERE]
+
+WAIT FOR THE END!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+del service ssh listen-address '0.0.0.0'
+set service ssh listen-address '172.16.150.2'
 ```
 
 ## FIREWALL
