@@ -71,7 +71,7 @@ END
 
 _VMWare Config: adap1: WAN adap2: DMZ adap3: LAN_
 
-
+### BASIC SET UP
 ```
 set system host-name 'edge01-david'
 set system name-server '10.0.17.2'
@@ -81,6 +81,17 @@ set system login user vyos authentication plaintext-password [PASS HERE]
 WAIT FOR THE END!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 del service ssh listen-address '0.0.0.0'
 set service ssh listen-address '172.16.150.2'
+```
+
+### Pulling config
+```
+wget -O  edgeconf "https://raw.githubusercontent.com/dthomsen116/SEC-350/main/edgefirewall"
+
+
+configure
+load edgeconf
+commit
+save
 ```
 
 ## FIREWALL
