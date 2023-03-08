@@ -364,6 +364,15 @@ systemctl enable dhcpd
 systemctl start dhcpd
 ```
 
+## BACKUP
+
+```
+show configuration commands \| grep -v "syslog global\\|ntp\\|login\\|console\\|config\\|hw-id\\|loopback\\|conntrack"
+```
+
+
+</div>
+
 # **Requirements**
 
 All Linux systems should have a named sudo or administrator user.
