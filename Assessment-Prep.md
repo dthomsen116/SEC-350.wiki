@@ -57,7 +57,7 @@ ssh-keygen.exe -f .\ssh-keys
 
 ### SFTP
 ```
-sftp david@10.0.17.27:ssh-keys.pub
+sftp david@10.0.17.15:ssh-keys.pub
 scp ssh-keys.pub david@172.16.50.4:travel.pub
 
 ssh david@172.16.50.4 
@@ -78,9 +78,6 @@ set system name-server '10.0.17.2'
 
 set system login user vyos authentication plaintext-password [PASS HERE]
 
-WAIT FOR THE END!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-del service ssh listen-address '0.0.0.0'
-set service ssh listen-address '172.16.150.2'
 ```
 
 ### Pulling config
@@ -122,9 +119,6 @@ rule 1:
 action accept
 state establised enable
 
-rule 999: 
-action accept
-source address 172.16.50.3
 ```
 
 ### NAME: LAN-2-DMZ
