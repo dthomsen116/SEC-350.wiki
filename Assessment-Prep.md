@@ -91,7 +91,7 @@ commit
 save
 ```
 
-## FIREWALL
+## FIREWALL BACKUP
 
 ### NAME: DMZ-2-LAN
 ```
@@ -313,9 +313,6 @@ interface eth2
 sudo adduser david
 sudo usermod -aG sudo david
 sudo hostnamectl set-hostname nginx-david
-
-sudo reboot
-sudo deluser champuser
 ```
 
 ### NGINX
