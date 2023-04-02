@@ -106,10 +106,16 @@ source address: End of the tunnel address.
 
 ## 
 
-[]()
-[]()
-[]()
-[]()
+[Wireguard Quickstart](https://www.wireguard.com/quickstart/)
+
+[Wireguard Conf](https://bootstrap-it.com/wireguard-vpn/)
+
+[Wireguard in Five Min](https://www.freecodecamp.org/news/build-your-own-wireguard-vpn-in-five-minutes/)
+
+[OpenAI Playground](https://platform.openai.com/overview)
+
+[Eric's TJ (Worked with him on 4/1/23)](https://github.com/FlameSpyro/Tech-Journal/wiki/SEC-350-Enterprise-and-Network-Security-Controls)
+
 
 
 
