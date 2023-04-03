@@ -15,8 +15,8 @@ Welcome to the SEC-350 wiki!
 | 2-26 | Lab 6.1 - Port Forwarding and Jump Boxes | [6.1](https://github.com/dthomsen116/SEC-350/wiki/Lab-6.1---Port-Forwarding-And-Jump-Boxes) |
 | 2-27 | Assessment Prep | [ASS](https://github.com/dthomsen116/SEC-350/wiki/Assessment-Prep) |
 | 3-26 | Lab 9.1 - Ad hoc VPN with SSH | [9.1](https://github.com/dthomsen116/SEC-350/wiki/9.1---VPN-with-SSH) |
-| 3-26 | 9.1 Network Diagram | [NETDIAG]() |
-| 3-26 | Project 2 - Applied Research - Remote Access | [2P](https://github.com/dthomsen116/SEC-350/wiki/Project2-WireGuard) |
+| 3-26 | 9.1 Network Diagram | [NETDIAG](https://github.com/dthomsen116/SEC-350/wiki/9.1---Network-Diagram) |
+| 4-2 | Project 2 - Applied Research - Remote Access | [2P](https://github.com/dthomsen116/SEC-350/wiki/Project2-WireGuard) |
 
 
 
