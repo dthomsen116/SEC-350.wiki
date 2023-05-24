@@ -18,6 +18,7 @@ Welcome to the SEC-350 wiki!
 | 3-26 | 9.1 Network Diagram | [NETDIAG](https://github.com/dthomsen116/SEC-350/wiki/9.1---Network-Diagram) |
 | 4-2 | Project 2 - Applied Research - Remote Access | [2P](https://github.com/dthomsen116/SEC-350/wiki/Project2-WireGuard) |
 | 4-9 | Lab 10. 1 - Wazuh - Windows Logging | [10.1](https://github.com/dthomsen116/SEC-350/wiki/Wazuh---Windows-Logging) |
+| 5-1 | Project 3 Threat Hunting (Final) | [11.1](https://app.gitbook.com/o/B26bga9EuOejTwI9iWGA/s/OhrBkUd9xz1HRIKiBrch/) |
 
 
 
